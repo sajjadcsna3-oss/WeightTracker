@@ -6,6 +6,7 @@ xcuserdata/
 
 # Build output
 DerivedData/
+.derived-data/
 build/
 *.ipa
 *.dSYM.zip

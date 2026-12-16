@@ -1,6 +1,6 @@
 # Model notices
 
-`WeightTracker/Resources/FoodRecognition.mlpackage` was converted for Core ML from the Food-101 EfficientNet-B1 model published at:
+`Weight Tracker- Health Journey/Resources/FoodRecognition.mlpackage` was converted for Core ML from the Food-101 EfficientNet-B1 model published at:
 
 - https://huggingface.co/gabrielganan/efficientnet_b1-food101
 

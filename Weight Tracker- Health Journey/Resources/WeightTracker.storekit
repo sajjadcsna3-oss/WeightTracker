@@ -1,0 +1,109 @@
+{
+  "identifier" : "C1F51A36-0526-4EDC-AC80-CB2EC1D94EE8",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "0000000000",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "9F4E607D-60F7-4688-81BC-5FE2BFC1FE61",
+      "localizations" : [
+
+      ],
+      "name" : "Weight Tracker Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "708120001",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlock Meal Lens, forecasts, themes, and advanced export.",
+              "displayName" : "Weight Tracker Pro Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.weighttracker.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Pro Monthly",
+          "subscriptionGroupID" : "9F4E607D-60F7-4688-81BC-5FE2BFC1FE61",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "708120002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlock Meal Lens, forecasts, themes, and advanced export.",
+              "displayName" : "Weight Tracker Pro Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.weighttracker.pro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Pro Yearly",
+          "subscriptionGroupID" : "9F4E607D-60F7-4688-81BC-5FE2BFC1FE61",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "59.99",
+          "familyShareable" : true,
+          "groupNumber" : 1,
+          "internalID" : "708120003",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Weight Tracker Pro with Family Sharing enabled.",
+              "displayName" : "Weight Tracker Pro Family",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.weighttracker.pro.family.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Pro Family Yearly",
+          "subscriptionGroupID" : "9F4E607D-60F7-4688-81BC-5FE2BFC1FE61",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
